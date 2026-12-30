@@ -1,3 +1,10 @@
+## 1.1.1 (2026-12-30)
+
+### Bug Fixes
+
+-  restore version to 1.0.0 in gradle.properties after failed 0.0.0 release run ([7bdb4](https://github.com/Forsakringskassan/rimfrost-service-handlaggning-asyncapi/commit/7bdb417bf95ea20) Ulf Slunga)  
+-  remove duplicate 1.0.0 entries and stale repo header from CHANGELOG.md ([c254f](https://github.com/Forsakringskassan/rimfrost-service-handlaggning-asyncapi/commit/c254f638fb9f3e8) Ulf Slunga)  
+
 ## 1.0.0 (2026-04-28)
 
 ### Breaking changes
